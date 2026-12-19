@@ -1,0 +1,5 @@
+.env
+*.zip
+__pycache__/
+.venv/
+xiaomi_notes_backup/
